@@ -23,7 +23,7 @@ registry = ["dep:oxideav-core", "oxideav-mesh3d/registry"]
 [dependencies]
 # Optional under the `registry` feature so consumers can use the
 # parser/encoder without pulling the framework dependency tree.
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 # Always-on: the typed model + Decoder/Encoder traits.
 oxideav-mesh3d = { version = "0.0", default-features = false }
 # `extras: HashMap<String, serde_json::Value>` round-trips loss-tolerant
